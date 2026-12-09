@@ -17,7 +17,7 @@ Escuela Colombiana de Ingeniería Julio Garavito
 ```
 Analitica-y-Metodos-Multivariados/
 └── Proyectos/
-    └── analisis-multivariado-cafe-AMMV/
+    └── 1070-Lotes-AMMV/
 ```
 
 ## Temas del curso
