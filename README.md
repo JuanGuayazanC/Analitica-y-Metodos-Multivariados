@@ -17,7 +17,7 @@ Escuela Colombiana de Ingeniería Julio Garavito
 ```
 Analitica-y-Metodos-Multivariados/
 └── Proyectos/
-    └── 1070-Lotes-AMMV/
+    └── Que-Revelan-los-Datos-Detras-del-Cafe-Arabica-AMMV/
 ```
 
 ## Temas del curso
