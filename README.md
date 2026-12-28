@@ -44,14 +44,12 @@ El curso aborda los siguientes temas.
 ## Herramientas
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="60" alt="Logo de R" title="R" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" alt="Logo de Python" title="Python" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="60" alt="Logo de Git" title="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="60" alt="Logo de R" title="R" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" alt="Logo de Python" title="Python" />
 </p>
 
 - **R:** análisis multivariado y visualización.
 - **Python:** implementaciones de métodos multivariados.
-- **Git:** gestión del repositorio y sus submódulos.
 
 ## Cómo usar este repositorio
 
