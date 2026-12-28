@@ -1,26 +1,36 @@
-# Analítica y métodos multivariados
+# Analítica y Métodos Multivariados (AMMV)
 
-Agrupa el proyecto final del curso, sobre la calidad del café arábica (970 lotes del Coffee Quality Institute), desarrollado en R y Python.
+Agrupa las actividades académicas y los proyectos del curso.
 
-Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, ver [Cómo usar este repositorio](#cómo-usar-este-repositorio).
+Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, consulta [Cómo usar este repositorio](#cómo-usar-este-repositorio).
 
-## Autor
+## Sobre la materia
 
-[JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
-Escuela Colombiana de Ingeniería Julio Garavito
+**Analítica y Métodos Multivariados (AMMV)**  
+**Unidad académica:** Coordinación de Ingeniería Estadística (IEST)  
+**Programa:** Ingeniería Estadística  
+**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito
 
-**Profesor:** Jaime Roberto Muñoz Luque, Ph.D.  
-**Herramientas:** R y Python
+**Profesor:** JAIME ROBERTO MUÑOZ LUQUE  
+**Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
+
+## Proyectos destacados
+
+- [¿Qué revelan los datos detrás del café arábica?](https://github.com/JuanGuayazanC/Que-Revelan-los-Datos-Detras-del-Cafe-Arabica-AMMV): Aplica reducción de dimensión, agrupamiento, clasificación y regresión a los atributos del café arábica.
 
 ## Estructura del proyecto
 
-```
-Analitica-y-Metodos-Multivariados/
-└── Proyectos/
-    └── Que-Revelan-los-Datos-Detras-del-Cafe-Arabica-AMMV/
+```text
+📦 Analitica-y-Metodos-Multivariados
+ ┣ 📂 Proyectos/
+ ┃ ┗ 🔗 Que-Revelan-los-Datos-Detras-del-Cafe-Arabica-AMMV    # Proyecto: ¿Qué revelan los datos detrás del café arábica?
+ ┣ ⚙️ .gitmodules    # Rutas y URL de los submódulos
+ ┗ 📄 README.md      # Este archivo
 ```
 
 ## Temas del curso
+
+El curso aborda los siguientes temas.
 
 - Análisis exploratorio multivariado y reducción de dimensión (PCA, Kernel PCA, t-SNE, UMAP).
 - Análisis factorial y de correspondencias.
@@ -31,19 +41,27 @@ Analitica-y-Metodos-Multivariados/
 
 - Cada submódulo es un repositorio independiente con su propio historial y README.
 
+## Herramientas
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="60" alt="Logo de R" title="R" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" alt="Logo de Python" title="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="60" alt="Logo de Git" title="Git" />
+</p>
+
+- **R:** análisis multivariado y visualización.
+- **Python:** implementaciones de métodos multivariados.
+- **Git:** gestión del repositorio y sus submódulos.
+
 ## Cómo usar este repositorio
 
-Este repositorio no contiene código directamente: es una colección de repositorios independientes (proyecto del curso), organizados por carpetas. Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
+Este repositorio no contiene código directamente. Cada submódulo de git apunta al repositorio de una actividad o proyecto, con su propio README.
 
-- **Para consultar una actividad puntual**: entra directamente a su carpeta en GitHub (o navega el submódulo) y revisa su propio README.
-- **Para tener todo el contenido en tu máquina**:
+> [!TIP]
+> En GitHub, abre la carpeta de una actividad para consultar su repositorio y README.
 
-```bash
-git clone --recurse-submodules https://github.com/JuanGuayazanC/Analitica-y-Metodos-Multivariados.git
-```
+## Acceso y aportes
 
-Si ya clonaste el repositorio sin submódulos:
+Si quieres consultar las actividades privadas o contribuir, [abre un issue](https://github.com/JuanGuayazanC/Analitica-y-Metodos-Multivariados/issues/new) en este repositorio.
 
-```bash
-git submodule update --init --recursive
-```
+Explora, estudia y colabora. 🌱
